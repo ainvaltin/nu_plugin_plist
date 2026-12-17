@@ -1,3 +1,6 @@
+This plugin is now an example in the [nu-plugin package](https://github.com/ainvaltin/nu-plugin) repository.
+At some point this repository here will be removed.
+
 # Nushell Plugin
 
 [Nushell](https://www.nushell.sh/)
